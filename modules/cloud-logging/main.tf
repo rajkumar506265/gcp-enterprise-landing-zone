@@ -17,7 +17,7 @@ resource "google_logging_project_sink" "audit" {
   name                   = "sandbox-audit-archive"
   destination            = "storage.googleapis.com/${google_storage_bucket.archive.name}"
   unique_writer_identity = true
-  filter                 = "log_id("cloudaudit.googleapis.com/activity") OR log_id("cloudaudit.googleapis.com/system_event")"
+  filter                 = "log_id(\"cloudaudit.googleapis.com/activity\") OR log_id(\"cloudaudit.googleapis.com/system_event\")"
 }
 resource "google_storage_bucket_iam_member" "writer" {
   for_each = var.source_projects

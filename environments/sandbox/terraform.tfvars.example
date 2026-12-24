@@ -1,0 +1,13 @@
+# Example only: replace every identifier with one you own.
+folder_id       = "123456789012"
+billing_account = "000000-000000-000000"
+project_ids = {
+  host     = "example-lz-network-host"
+  workload = "example-lz-workload"
+  archive  = "example-lz-log-archive"
+}
+region                        = "asia-south1"
+subnet_cidr                    = "10.42.0.0/24"
+network_users                  = []
+enable_key_creation_guardrail  = false
+enable_log_archive            = false
